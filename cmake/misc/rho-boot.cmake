@@ -46,7 +46,7 @@ block()
     endif()
   endif()
   if(NOT DEFINED RHO_REPOSITORY)
-    set(RHO_REPOSITORY "https:://github.com/reMarkable/rho-oss")
+    set(RHO_REPOSITORY "https://github.com/reMarkable/rho-oss")
   endif()
 
   # Git code is copied and modified from __rho_git.cmake
